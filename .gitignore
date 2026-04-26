@@ -1,0 +1,56 @@
+# Build output
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven local cache
+.m2/
+.mvn/timing.properties
+
+# IDE/editor files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Local application configuration
+src/main/resources/application.yml
+src/main/resources/application.yaml
+src/main/resources/application-*.yml
+src/main/resources/application-*.yaml
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+/config/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.asc
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.tmp
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
